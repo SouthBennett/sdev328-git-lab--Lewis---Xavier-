@@ -43,6 +43,11 @@ const poem = `
     Who brave the night and make it work.
     We'll meet again at dawn's first ray,
     With coffee brewed and bugs to slay.
+
+    But just remember, what was done,
+    This coding journey is kinda of fun.
+    Just make sure you dont stress too much,
+    With syntax, and such and such.
 `;
 
 console.log(poem);
